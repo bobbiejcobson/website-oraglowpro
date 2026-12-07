@@ -1,0 +1,31 @@
+# OraGlowPro Independent Guide
+
+> An independent, affiliate-supported guide to OraGlowPro, a peppermint chewable supplement for oral care and fresh breath. This site does not make or sell the product. Facts checked 7 December 2026.
+
+## Key facts
+- Sold as 30 peppermint chewable tablets per bottle; 1 tablet daily.
+- Vendor describes it as free of gluten, dairy and soy, non-GMO and vegan-friendly.
+- Available only online through the official store.
+- Refunds within 60 days of purchase; the Refund Policy requires returning unused or empty bottles.
+- No clinical trial of the finished product was found.
+- The probiotic blend lists a total of 40 mg and 3.5 billion CFU but not per-strain amounts.
+- Label lines (per serving): Inulin (Chicory Root) 100 mg; Proprietary Probiotic Blend (L. paracasei, L. reuteri, B. lactis BL-04R, L. salivarius) 40 mg (3.5 billion CFU); Grape Skin Extract (Vitis vinifera) 10 mg; Cranberry Extract (Vaccinium macrocarpon) 10 mg; Carrot Powder (Daucus carota) 10 mg; Xylitol & Peppermint Leaf (other ingredients)
+- Prices per order page: 2-Bottle Pack $79/bottle, total $158 (Shipping added at checkout), 6-Bottle Pack $49/bottle, total $294 (Includes free US shipping), 3-Bottle Pack $69/bottle, total $207 (Includes free US shipping)
+- Seller guarantee: 60 days (seller terms apply)
+- Sold through the official website; BuyGoods is the retailer
+
+## Main pages
+- [Home](https://website-oraglowpro.vercel.app/): overview and product information
+- [Benefits](https://website-oraglowpro.vercel.app/#benefits)
+- [How It Works](https://website-oraglowpro.vercel.app/#how-it-works)
+- [Ingredients](https://website-oraglowpro.vercel.app/#ingredients)
+- [Comparison](https://website-oraglowpro.vercel.app/#comparison)
+- [Pricing](https://website-oraglowpro.vercel.app/#pricing)
+- [FAQ](https://website-oraglowpro.vercel.app/#faqs)
+- [Sources](https://website-oraglowpro.vercel.app/#sources): educational resources
+- [Privacy Policy](https://website-oraglowpro.vercel.app/privacy-policy/)
+- [Terms of Use](https://website-oraglowpro.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://website-oraglowpro.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://website-oraglowpro.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://website-oraglowpro.vercel.app/shipping-policy/)
+- [Refund Policy](https://website-oraglowpro.vercel.app/refund-policy/)
